@@ -6,7 +6,7 @@ function Products() {
     return (
         <div className="products">
             <div className="box">
-                <img src={one}></img>
+                <img src={one} alt="Fogg"></img>
                 <p>Fogg Wood Extreme, Eau De Parfum, Long-lasting Perfume, 100ml</p>
             </div>
             <div class="box">
